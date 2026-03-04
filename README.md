@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi, welcome ✨
+
+I’m a UNICAMP graduate geologist passionate about geoscience and data analysis.
+
+---
+### Connect with me:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isabela-cutrim-7b9247207/)
 
 <!--
 **cutrimisabelaec/cutrimisabelaec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
